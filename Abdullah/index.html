@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlpineAscents</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        body {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .container {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            position: absolute;
+            z-index: 1;
+            width: 1700px;
+            margin: 20px 80px 0px 80px;
+            border-radius: 30px;
+            background-color: rgba(245, 245, 245, 0.63);
+        }
+
+        .btn {
+            background-color: rgba(255, 166, 0, 0.877);
+            padding: 9px 25px;
+            border-radius: 15px;
+            font-weight: bold;
+            font-family: "poppins";
+            font-size: 15px;
+            border: 0cap;
+        }
+
+        .btn i {
+            font-size: 15px;
+            margin-right: 5px;
+        }
+
+        ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            font-size: 20px;
+        }
+
+        ul li {
+            list-style: none;
+        }
+
+        ul a {
+            text-decoration: none;
+            color: black;
+        }
+
+        .home {
+            border: solid black;
+            height: auto;
+            width: 1895px;
+        }
+
+        .homeimage img {
+            width: 100%;
+        }
+
+        .hometext {
+            border: 10px solid black;
+            position: absolute;
+            top: 200px;
+            left: 150px;
+            height: 65%;
+            width: 83%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .hometext1 {
+            border: solid pink;
+            font-size: 40px;
+            line-height: 0.3;
+            width: 100%;
+            height: 100%;
+        }
+
+        .hometext1 p {
+            font-size: 25px;
+            line-height: 1.2;
+            color: rgb(78, 77, 77);
+            letter-spacing: 0.8px;
+            text-transform: capitalize;
+        }
+
+        .homebtn {
+            width: 200px;
+            font-size: 16px;
+            height: 50px;
+            border-radius: 30px;
+            background-color: rgb(37, 37, 37);
+            color: whitesmoke;
+            border: none;
+            font-weight: bold;
+        }
+
+        .homebtn i {
+            margin-left: 20px;
+            font-size: 20px;
+        }
+
+        .playbtn i {
+            margin-left: 20px;
+            padding: 8px 8px 8px 10px;
+            font-size: 40px;
+            background-color: rgba(59, 58, 58, 0.795);
+            border-radius: 100%;
+            color: white;
+        }
+
+        .homebutton {
+            padding-left: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .homebutton .bx bx-right-arrow-alt {
+            position: absolute;
+        }
+
+        .story {
+            margin-left: 10px;
+        }
+
+        .info {
+            margin-top: 30px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .info h5 {
+            margin: 0px;
+            margin-top: 30px;
+            padding-right: 80px;
+            font-size: 40px;
+        }
+
+        .info p {
+            font-size: 20px;
+            line-height: 0;
+        }
+
+        .info1 {
+            border-right: solid grey;
+        }
+
+        .info2 {
+            border-right: solid grey;
+        }
+
+        .hometext2 {
+            border: solid pink;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .homecontainer {
+            border: solid red;
+            height: 200px;
+            width: 600px;
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .pic{
+            border: solid black;
+            height: 80%;
+            width: 30%;
+        }
+
+        .home-c-text1{
+            line-height: 0px;
+        }
+
+        .card-material{
+            border: solid black;
+            display: flex;
+            gap:10px;
+            line-height: 0;
+        }
+
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <h1>AlpineAscents</h1>
+        </div>
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Mountaineering</a><i class='bx bx-chevron-down'></i></li>
+            <li><a href="">Explore</a><i class='bx bx-chevron-down'></i></li>
+            <li><a href="">Guidelines</a></li>
+        </ul>
+
+        <button class="btn">
+            <i class='bx bx-shield-quarter'></i>Pre-Climb Check
+        </button>
+    </div>
+
+    <div class="home">
+        <div class="homeimage">
+            <img src="homepg.png" alt="">
+        </div>
+
+        <div class="hometext">
+            <div class="hometext1">
+                <h1>Access Bright</h1>
+                <h1>Skiing Journey</h1>
+                <p>
+                    journey where the crisp mountain air meets the thrill of the descent. Alpine adventure is your
+                    gateway to the enchanting world of skiing, where every turn is a new discovery and every slope tell
+                    a story.
+                </p>
+                <div class="homebutton">
+                    <button class="homebtn">
+                        Get to know
+                    </button><i class='bx bx-right-arrow-alt'></i>
+
+                    <span class="playbtn">
+                        <i class='bx bx-play'></i>
+                    </span>
+
+                    <div class="story">
+                        <p>watch<br>
+                            Our Story</p>
+                    </div>
+                </div>
+
+                <div class="info">
+                    <div class="info1">
+                        <h5>435+</h5>
+                        <p>Skiing Areas</p>
+                    </div>
+                    <div class="info2">
+                        <h5>29K</h5>
+                        <p>Happy Skier</p>
+                    </div>
+                    <div class="info3">
+                        <h5>4.8</h5>
+                        <p>Overall Rating</p>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="hometext2">
+                <div class="homecontainer">
+                    <div class="pic">
+                        <div class="home-c-image">
+                            <img src="" alt="">
+                        </div>
+                        <div class="home-c-text1">
+                            <h2>435, Alps</h2><br>
+                            <p>Mountain</p>
+                        </div>
+                    </div>
+                    <div class="home-c-text">
+                        <div class="card-p">
+                            <p>Alps, South-Central Europe</p>
+                        </div>
+                        <div class="card-material">
+                            <div class="material-left">
+                                <p>4.8</p>
+                            </div>
+                            <div class="material-right">
+                                <div class="m-r-p">
+                                    <p class="m-para1">
+                                    HL: -17 / 02
+                                </p>
+                                <p class="m-para1">
+                                    HL: -17 / 02
+                                </p>
+                                <p class="m-para1">
+                                    HL: -17 / 02
+                                </p>
+                                </div>
+                                <div class="m-r-b">
+                                    <button>Veiw Map</button>
+                                </div>
+                                <div class="icon"></div>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
